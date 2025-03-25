@@ -183,6 +183,154 @@ bash setup.sh
 
 ## Membuat model kustom 1040 Formulir
 
+Untuk membuat model yang disusun, pertama-tama kita harus membuat dua atau lebih model kustom. Untuk membuat model kustom pertama:
+
+1. Di tab browser baru, mulai [Azure AI Document Intelligence Studio](https://formrecognizer.appliedai.azure.com/studio).
+2. Gulir ke bawah, lalu di bawah Model kustom, pilih Model kustom.
+3. Jika Anda diminta untuk masuk ke akun Anda, gunakan kredensial Azure Anda.
+4. Jika Anda ditanya sumber daya Azure AI Document Intelligence mana yang akan digunakan, pilih langganan dan nama sumber daya yang Anda gunakan saat membuat sumber daya Azure AI Document Intelligence.
+5. Di bawah Proyek Saya, pilih + Buat proyek.
+6. Di kotak teks Nama proyek, ketik 1040 Formulir, lalu pilih Lanjutkan.
+7. Pada halaman Mengonfigurasi sumber daya layanan, dalam daftar drop-down Langganan, pilih langganan Azure Anda.
+8. Dalam daftar drop-down Grup sumber daya, pilih DocumentIntelligenceResources.
+9. Dalam daftar drop-down Azure AI Document Intelligence atau Azure AI Service Resource, pilih DocumentIntelligence
+10. Dalam daftar drop-down versi API, pastikan 2022-06-30-preview dipilih, lalu pilih Lanjutkan.
+
+![image](https://github.com/user-attachments/assets/0a6e8a06-136b-45f8-ae9f-99a7e07625f0)
+
+11. Pada halaman Mengonfigurasi sumber data pelatihan, dalam daftar drop-down Langganan, pilih langganan Azure Anda.
+12. Dalam daftar drop-down Grup sumber daya, pilih DocumentIntelligenceResources.
+13. Dalam daftar drop-down Akun penyimpanan, pilih satu-satunya akun penyimpanan yang tercantum.
+14. Dalam daftar drop-down kontainer blob, pilih 1040examples, lalu pilih Lanjutkan.
+
+![image](https://github.com/user-attachments/assets/41c6ad27-b398-47a9-a6b5-e3eb1337037c)
+
+15. Di halaman Tinjau dan buat, pilih Buat proyek.
+
+## Beri label model kustom 1040 Forms
+
+Sekarang, mari kita beri label bidang dalam contoh formulir:
+
+1. Di halaman Data label, di kanan atas halaman, pilih +, lalu pilih Bidang.
+
+![image](https://github.com/user-attachments/assets/6a679b9a-842f-4a45-9f4d-56eab3aee831)
+
+2. Ketik FirstName lalu tekan .Enter
+3. Dalam dokumen, pilih John, lalu pilih FirstName.
+
+![image](https://github.com/user-attachments/assets/434bb4be-fa96-4fe3-a5d0-6a1672ccb89d)
+
+4. Di kanan atas halaman, pilih +, lalu pilih Bidang.
+5. Ketik LastName lalu tekan .Enter
+6. Dalam dokumen, pilih Doe, lalu pilih LastName.
+7. Di kanan atas halaman, pilih +, lalu pilih Bidang.
+8. Ketik Kota lalu tekan .Enter
+9. Dalam dokumen, pilih Los Angeles lalu pilih Kota.
+10. Di kanan atas halaman, pilih +, lalu pilih Bidang.
+11. Ketik State lalu tekan .Enter
+12. Dalam dokumen, pilih CA lalu pilih Status.
+13. Ulangi proses pelabelan untuk formulir yang tersisa dalam daftar di sebelah kiri. Beri label empat bidang yang sama: Nama Depan, Nama Belakang, Kota, dan Negara Bagian.
+
+> Untuk tujuan latihan ini, kami hanya menggunakan lima contoh formulir dan hanya memberi label empat bidang. Dalam model dunia nyata, Anda harus menggunakan sampel sebanyak mungkin untuk memaksimalkan akurasi dan keyakinan prediksi Anda. Anda juga harus memberi label pada semua bidang yang tersedia dalam formulir, bukan hanya empat bidang.
+
+## Melatih model kustom 1040 Formulir
+
+Sekarang setelah formulir sampel diberi label, kita dapat melatih model kustom pertama:
+
+1. Di Azure AI Document Intelligence Studio, pilih Latih.
+2. Dalam dialog Melatih model baru, di kotak teks ID Model, ketik 1040FormsModel.
+3. Dalam daftar drop-down Mode build, pilih Templat, lalu pilih Latih.
+4. Dalam dialog Pelatihan sedang berlangsung, pilih Buka Model.
+
+
+## Membuat model kustom Formulir 1099
+
+Sekarang, Anda harus membuat model kedua, yang akan Anda latih pada contoh formulir pajak 1099:
+
+1. Di Azure AI Document Intelligence Studio, pilih Model kustom.
+2. Di bawah Proyek Saya, pilih + Buat proyek.
+3. Di kotak teks Nama proyek, ketik 1099 Formulir, lalu pilih Lanjutkan.
+4. Pada halaman Mengonfigurasi sumber daya layanan, dalam daftar drop-down Langganan, pilih langganan Azure Anda.
+5. Dalam daftar drop-down Grup sumber daya, pilih DocumentIntelligenceResources.
+6. Dalam daftar drop-down Azure AI Document Intelligence atau Azure AI Service Resource, pilih DocumentIntelligence
+7. Dalam daftar drop-down versi API, pastikan 2022-06-30-preview dipilih, lalu pilih Lanjutkan.
+
+![image](https://github.com/user-attachments/assets/b20aacae-e746-4aed-ba46-e59c63739886)
+
+8. Pada halaman Mengonfigurasi sumber data pelatihan, dalam daftar drop-down Langganan, pilih langganan Azure Anda.
+9. Dalam daftar drop-down Grup sumber daya, pilih DocumentIntelligenceResources.
+10. Dalam daftar drop-down Akun penyimpanan, pilih satu-satunya akun penyimpanan yang tercantum.
+11. Dalam daftar drop-down kontainer blob, pilih 1099examples, lalu pilih Lanjutkan.
+12. Di halaman Tinjau dan buat, pilih Buat proyek.
+
+## Beri label model kustom 1099 Forms
+
+Sekarang, beri label contoh formulir dengan beberapa bidang:
+
+1. Di halaman Data label, di kanan atas halaman, pilih +, lalu pilih Bidang.
+2. Ketik FirstName lalu tekan .Enter
+3. Dalam dokumen, pilih John, lalu pilih FirstName.
+4. Di kanan atas halaman, pilih +, lalu pilih Bidang.
+5. Ketik LastName lalu tekan .Enter
+6. Dalam dokumen, pilih Doe, lalu pilih LastName.
+7. Di kanan atas halaman, pilih +, lalu pilih Bidang.
+8. Ketik Kota lalu tekan .Enter
+9. Dalam dokumen, pilih New Haven lalu pilih Kota.
+10. Di kanan atas halaman, pilih +, lalu pilih Bidang.
+11. Ketik State lalu tekan .Enter
+12. Dalam dokumen, pilih CT lalu pilih Status.
+13. Ulangi proses pelabelan untuk formulir yang tersisa dalam daftar di sebelah kiri. Beri label empat bidang yang sama: Nama Depan, Nama Belakang, Kota, dan Negara Bagian.
+
+## Melatih model kustom 1099 Formulir
+
+Anda sekarang dapat melatih model kustom kedua:
+
+1. Di Azure AI Document Intelligence Studio, pilih Latih.
+2. Dalam dialog Melatih model baru, di kotak teks ID Model, ketik 1099FormsModel.
+3. Dalam daftar drop-down Mode build, pilih Templat, lalu pilih Latih.
+4. Dalam dialog Pelatihan sedang berlangsung, pilih Buka Model.
+5. Proses pelatihan bisa memakan waktu beberapa menit. Segarkan browser sesekali hingga kedua model menampilkan status berhasil.
+
+## Membuat dan merakit model yang disusun
+
+Dua model khusus, yang menganalisis formulir pajak 1040 dan 1099, sekarang selesai. Anda dapat melanjutkan untuk membuat model yang disusun:
+
+1. Di halaman Model Kecerdasan Dokumen Azure AI, pilih 1040FormsModel dan 1099FormsModel.
+2. Di bagian atas daftar model, pilih Tulis.
+
+![image](https://github.com/user-attachments/assets/9ad71b9c-3998-47e0-9ae7-f3dcb03b551b)
+
+3. Dalam dialog Tulis model baru, di kotak teks ID Model, ketik TaxFormsModel lalu pilih Tulis. Azure AI Document Intelligence membuat model yang disusun dan menampilkannya dalam daftar model kustom:
+
+## Gunakan model yang disusun
+
+Sekarang setelah model yang disusun selesai, mari kita uji dengan contoh formulir:
+
+1. Di [portal Microsoft Azure](https://portal.azure.com/learn.docs.microsoft.com), pilih Semua sumber daya, lalu pilih akun penyimpanan formsrecstorage<xxxxx>, di mana <xxxxx> adalah angka acak.
+2. Di bawah Penyimpanan data, pilih Kontainer, lalu pilih TestDoc.
+3. Di sebelah kanan f1040_7.pdf, pilih ... lalu pilih Unduh.
+4. Simpan dokumen PDF ke komputer lokal Anda dan catat lokasi yang disimpan.
+5. Di Azure AI Document Intelligence Studio, pilih TaxFormsModel, lalu pilih Uji.
+6. Pilih + Tambahkan, lalu telusuri ke lokasi tempat Anda menyimpan dokumen PDF.
+7. Pilih f1040_7.pdf, lalu pilih Buka.
+8. Pilih Analisis. Azure AI Document Intelligence menganalisis formulir dengan menggunakan model yang disusun.
+
+![image](https://github.com/user-attachments/assets/d037f898-3e35-4dca-880f-631190e1630b)
+
+9. Dokumen yang Anda analisis adalah contoh formulir pajak 1040. Periksa properti DocType untuk melihat apakah model kustom yang benar telah digunakan. Periksa juga nilai FirstName, LastName, City, dan State yang diidentifikasi oleh model.
+
+## Bersihkan sumber daya latihan
+
+Sekarang setelah Anda melihat cara kerja model yang disusun, mari kita hapus sumber daya yang Anda buat di langganan Azure Anda.
+
+1. Di [portal Microsoft Azure](https://portal.azure.com/learn.docs.microsoft.com), pilih Grup sumber daya.
+2. Dalam daftar grup sumber daya, pilih DocumentIntelligenceResources, lalu pilih Hapus grup sumber daya.
+3. Dalam kotak teks KETIK NAMA GRUP SUMBER DAYA, ketik DocumentIntelligenceResources lalu pilih Hapus untuk menghapus sumber daya Document Intelligence dan akun penyimpanan.
+
+## Pelajari lebih lanjut
+* [Menyusun model kustom](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-composed-models)
+* [Bangun himpunan data pelatihan Anda untuk model kustom](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/how-to-guides/build-custom-model-v3)
+
 
 
 
