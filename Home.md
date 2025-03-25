@@ -331,6 +331,19 @@ Sekarang setelah Anda melihat cara kerja model yang disusun, mari kita hapus sum
 * [Menyusun model kustom](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-composed-models)
 * [Bangun himpunan data pelatihan Anda untuk model kustom](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/how-to-guides/build-custom-model-v3)
 
+![image](https://github.com/user-attachments/assets/2aa6008b-495e-4bed-8886-beccf2b05f1d)
 
+## Ringkasan
 
+Jika Anda telah membuat beberapa model kustom di Azure AI Document Intelligence, mungkin sulit untuk menentukan model terbaik untuk digunakan saat Anda mengirimkan formulir atau dokumen untuk dianalisis. Azure AI Document Intelligence dapat membantu dalam hal ini jika Anda membuat model yang disusun dari dua atau beberapa model kustom. Saat Anda mengirimkan formulir ke model yang disusun, Forms Analyzer secara otomatis mengklasifikasikannya dan menentukan model kustom terbaik untuk digunakan untuk analisis.
+
+Sekarang setelah Anda menyelesaikan modul ini, Anda dapat:
+
+* Jelaskan masalah bisnis yang akan Anda gunakan untuk memecahkan model yang disusun.
+* Buat model yang disusun yang dapat menganalisis formulir dalam berbagai format.
+
+## Pelajari lebih lanjut
+
+* [Model kustom yang disusun](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-composed-models)
+* [Bangun himpunan data pelatihan Anda untuk model kustom](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/how-to-guides/build-a-custom-model)
 
